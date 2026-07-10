@@ -65,7 +65,7 @@ Since this project consists of raw HTML, CSS, and JS, you do not need to install
 
 ## How to Change Canonical URLs & JSON-LD Schemas
 
-Once deployed, you should replace the placeholder URL (`https://sujal6067.github.io/funngro-redesign`) with your official deployment URL.
+Once deployed, you should replace the placeholder URL (`https://Sujal0786.github.io/funngro-redesign`) with your official deployment URL.
 
 1. **In `index.html`**:
    - Locate line 10: `<link rel="canonical" href=".../index.html">`

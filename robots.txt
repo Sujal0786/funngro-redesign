@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Sitemap Location
-Sitemap: https://sujal6067.github.io/funngro-redesign/sitemap.xml
+Sitemap: https://Sujal0786.github.io/funngro-redesign/sitemap.xml
