@@ -1,0 +1,6 @@
+# robots.txt for Funngro Redesign
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://sujal6067.github.io/funngro-redesign/sitemap.xml
